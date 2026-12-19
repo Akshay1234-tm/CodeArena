@@ -11,6 +11,16 @@ CodeArena is a full-stack coding practice tracker that helps developers organize
 - **Filters:** Filter problems by difficulty, status, and platform.
 - **Progress Tracking:** Track problems as To Do, Attempted, or Solved.
 - **Database Persistence:** Store coding practice data in MongoDB.
+## Screenshots
+
+### Dashboard
+![CodeArena Dashboard](docs/screenshots/dashboard.png)
+
+### Add Problem
+![Add Coding Problem](docs/screenshots/add-problem.png)
+
+### Search and Filters
+![Search and Filter Problems](docs/screenshots/search-filters.png)
 
 ## Tech Stack
 
