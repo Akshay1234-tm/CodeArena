@@ -74,7 +74,7 @@ CodeArena/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Akshay1234-tm/CodeArena.git
 cd CodeArena
 ```
 
@@ -159,9 +159,10 @@ AI-generated recommendations were independently evaluated before deciding whethe
 - Verified the existing backend endpoints and evaluated the proposed implementation.
 
 **Activity 3: Frontend Code Review**
-- Code0 reviewed the React component and CSS.
-- Identified potential improvements in API error handling, environment configuration, filtering, and URL validation.
-- Independently evaluated suggestions and avoided unnecessary changes to working functionality.
+- Code0 reviewed the React component and CSS, suggesting improvements to API configuration, state handling, error handling, and form validation.
+- Independently verified the suggestions against the existing implementation.
+- Confirmed that CRUD and bookmark updates already wait for successful API responses, and URL inputs already use browser URL validation.
+- Evaluated the remaining suggestions and avoided unnecessary changes to working functionality.
 
 ## Testing
 
